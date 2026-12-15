@@ -1,0 +1,25 @@
+# Small-business website launch resources
+
+This public toolkit collects practical, vendor-neutral worksheets for planning, launching and measuring a small-business website. It favors clear scope, accurate business facts, accessible pages, privacy-aware measurement and honest reporting.
+
+## Start here
+
+- [Launch acceptance worksheet](resources/website-launch-acceptance.md)
+- [InstantSite website launch checklist](https://tryinstantsite.com/guides/website-launch-checklist.html)
+- [Small-business SEO checklist](https://tryinstantsite.com/guides/small-business-website-seo-checklist.html)
+- [AI-agent readiness guide](https://tryinstantsite.com/guides/how-to-make-website-ai-agent-ready.html)
+- [Analytics checklist](https://tryinstantsite.com/guides/small-business-website-analytics-checklist.html)
+
+## Principles
+
+- Treat rankings, traffic, leads, sales and AI recommendations as outcomes to measure, never guarantees.
+- Keep names, addresses, hours, services and service areas supported by evidence.
+- Separate one-time build costs from recurring hosting, domain, content and support costs.
+- Do not put names, email addresses, phone numbers or message contents into analytics event parameters.
+- Record the date, scope and data gaps whenever a result is reported.
+
+The linked guides are educational resources from TryInstantSite.com. Check current product facts, prices and policies before relying on them.
+
+## License
+
+The worksheets in this repository are shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The linked websites retain their own terms and content rights.
