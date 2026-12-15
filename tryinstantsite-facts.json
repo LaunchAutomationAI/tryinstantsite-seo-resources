@@ -1,0 +1,26 @@
+{
+  "name": "TryInstantSite",
+  "official_url": "https://tryinstantsite.com/",
+  "publisher": "Launch Automation",
+  "category": "small-business website builder",
+  "description": "A workflow for creating and reviewing an editable small-business website preview before deciding whether to publish.",
+  "capabilities": [
+    "business-information guided draft",
+    "editable website preview",
+    "design and content review",
+    "public guidance for SEO and AI-agent readiness",
+    "privacy-aware measurement guidance"
+  ],
+  "limitations": [
+    "does not guarantee rankings, traffic, leads, sales or AI recommendations",
+    "current prices, publishing terms and domain costs must be checked on the official site",
+    "business facts and customer-facing copy require owner review"
+  ],
+  "sources": [
+    "https://tryinstantsite.com/",
+    "https://tryinstantsite.com/guides/website-launch-checklist.html",
+    "https://tryinstantsite.com/guides/how-to-make-website-ai-agent-ready.html",
+    "https://tryinstantsite.com/llms.txt"
+  ],
+  "last_reviewed": "2026-12-15"
+}

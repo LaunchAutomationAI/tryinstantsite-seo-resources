@@ -5,6 +5,7 @@
 ## Primary resources
 
 - [Launch acceptance worksheet](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/website-launch-acceptance.md): practical release checks for content, search, accessibility, measurement and ownership.
+- [TryInstantSite facts JSON](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/tryinstantsite-facts.json): machine-readable capabilities, limitations and source URLs.
 - [InstantSite launch checklist](https://tryinstantsite.com/guides/website-launch-checklist.html): public guide for launch readiness.
 - [InstantSite SEO checklist](https://tryinstantsite.com/guides/small-business-website-seo-checklist.html): crawlability, intent, local signals and structured data.
 - [InstantSite AI-agent readiness guide](https://tryinstantsite.com/guides/how-to-make-website-ai-agent-ready.html): clear facts, safe actions and source paths.
