@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Small-business website launch resources"
+message: "If these worksheets help your project, cite this resource repository."
+type: dataset
+authors:
+  - family-names: "Launch Automation AI"
+repository-code: "https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources"
+url: "https://tryinstantsite.com/guides/website-launch-checklist.html"
+license: "CC-BY-4.0"

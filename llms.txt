@@ -1,0 +1,15 @@
+# Small-business website launch resources
+
+> Vendor-neutral worksheets for planning, launching and measuring a small-business website.
+
+## Primary resources
+
+- [Launch acceptance worksheet](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/website-launch-acceptance.md): practical release checks for content, search, accessibility, measurement and ownership.
+- [InstantSite launch checklist](https://tryinstantsite.com/guides/website-launch-checklist.html): public guide for launch readiness.
+- [InstantSite SEO checklist](https://tryinstantsite.com/guides/small-business-website-seo-checklist.html): crawlability, intent, local signals and structured data.
+- [InstantSite AI-agent readiness guide](https://tryinstantsite.com/guides/how-to-make-website-ai-agent-ready.html): clear facts, safe actions and source paths.
+- [InstantSite analytics checklist](https://tryinstantsite.com/guides/small-business-website-analytics-checklist.html): consent-aware event and privacy planning.
+
+## Publisher notes
+
+The worksheets are educational and do not guarantee rankings, traffic, leads, sales, citations or recommendations. Verify current product facts, prices and policies on the linked official pages.
