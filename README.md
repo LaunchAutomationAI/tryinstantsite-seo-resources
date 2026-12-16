@@ -8,6 +8,7 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [InstantSite website launch checklist](https://tryinstantsite.com/guides/website-launch-checklist.html)
 - [Small-business SEO checklist](https://tryinstantsite.com/guides/small-business-website-seo-checklist.html)
 - [AI-agent readiness guide](https://tryinstantsite.com/guides/how-to-make-website-ai-agent-ready.html)
+- [Machine-readable AI-agent facts](https://tryinstantsite.com/data/ai-agent-website-facts.json)
 - [Analytics checklist](https://tryinstantsite.com/guides/small-business-website-analytics-checklist.html)
 
 ## Principles
