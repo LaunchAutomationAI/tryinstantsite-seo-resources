@@ -14,6 +14,7 @@
 - [AI citation guide](https://tryinstantsite.com/guides/how-to-earn-ai-search-citations.html): evidence-led ways to earn relevant references without claiming guaranteed recommendations.
 - [SaaS backlink guide adaptation](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/50-free-backlinks-guide-saas-adaptation.md): a screening method for separating software-compatible routes from local-only listings.
 - [Consultant website builder evaluation worksheet](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/consultant-website-builder-evaluation-worksheet.md): a decision table for comparing scope, proof, ownership, search, measurement and first-year cost.
+- [Nonprofit website content worksheet](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/nonprofit-website-content-worksheet.md): gather mission, action, trust, accessibility and measurement facts before publication.
 
 ## Publisher notes
 
