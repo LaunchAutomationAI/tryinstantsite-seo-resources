@@ -27,4 +27,4 @@ Use this worksheet to compare a hosted website builder with a custom agency buil
 
 Write the evidence URL, date checked, unanswered question and owner for each item. A lower price is not automatically a better fit if ownership, accessibility, measurement or maintenance remain unclear.
 
-For practical follow-up checks, see the [website builder evidence comparison protocol](https://tryinstantsite.com/guides/website-builder-evidence-comparison-protocol.html) and the [website builder cost comparison](https://tryinstantsite.com/guides/website-builder-cost-comparison.html).
+For practical follow-up checks, see the [AI website builder evaluation guide](https://tryinstantsite.com/guides/ai-website-builder-evaluation-guide.html) and the [website builder cost comparison](https://tryinstantsite.com/guides/website-builder-cost-comparison.html).
