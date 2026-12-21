@@ -66,6 +66,7 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [Website facts to cite checklist](resources/website-facts-to-cite-checklist.md), for checking public facts and destination links before a profile is published
 - [Website brief acceptance checklist](resources/website-brief-acceptance-checklist.md), for reviewing a draft before it becomes the public site
 - [Backlink quality and indexing checklist](resources/backlink-quality-and-indexing-checklist.md), for screening routes and verifying public pages before crediting a link
+- [Website builder ownership handoff checklist](resources/website-builder-ownership-handoff-checklist.md), for transferring domains, content, measurement and publishing access safely
 - [InstantSite website launch checklist](https://tryinstantsite.com/guides/website-launch-checklist.html)
 - [Small-business SEO checklist](https://tryinstantsite.com/guides/small-business-website-seo-checklist.html)
 - [AI-agent readiness guide](https://tryinstantsite.com/guides/how-to-make-website-ai-agent-ready.html)
