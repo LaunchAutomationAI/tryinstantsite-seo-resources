@@ -1,20 +1,22 @@
 # New website promotion log
 
-Use this log to record promotion that is relevant, permission-aware and measurable after launch.
+Use this log to promote a new website through useful, relevant channels while keeping claims and evidence auditable.
 
-| Date | Channel | Audience or community | Message or resource | Link | Permission or policy checked | Result window |
-| --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
+## Promotion record
 
-## Promotion rules
+- Date and channel
+- Audience fit and reason for choosing the channel
+- Exact public URL and target page
+- Description or post text used
+- Link attribute or public-page evidence
+- Follow-up date and result
 
-- Share a useful answer or resource, not a repeated unsolicited pitch.
-- Follow each community's posting rules and disclosure requirements.
-- Use a descriptive URL and record the public source page when available.
-- Do not buy links, create fake reviews or promise rankings.
-- Measure clicks and qualified actions over a defined period.
+## Quality checks
 
-Related guide: [How to promote a new business website](https://tryinstantsite.com/guides/how-to-promote-a-new-business-website.html)
+- Publish only where the audience expects this kind of resource.
+- Prefer a genuinely useful guide, worksheet or answer over a bare link drop.
+- Do not create duplicate profiles, misleading reviews or reciprocal-link schemes.
+- Check the public page anonymously after publishing and record the response code.
+- Count a backlink only once, after the public source page and target resolve.
 
-Publisher note: Independent educational worksheet. Promotion outcomes vary by channel and audience.
+For additional ideas, see [how to promote a new business website](https://tryinstantsite.com/guides/how-to-promote-a-new-business-website.html) and the [small-business SEO checklist](https://tryinstantsite.com/guides/small-business-website-seo-checklist.html).

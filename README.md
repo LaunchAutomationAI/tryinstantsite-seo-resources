@@ -95,6 +95,10 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [Website builder comparison worksheet](resources/website-builder-comparison-worksheet.md), for comparing ownership, search, accessibility, measurement and maintenance evidence
 - [Small-business website FAQ planner](resources/small-business-website-faq-planner.md), for drafting direct, supported answers and aligned markup
 - [Website launch measurement checklist](resources/website-launch-measurement-checklist.md), for recording privacy-aware analytics and search baselines
+- [Consultant website proof checklist](resources/consultant-website-proof-checklist.md), for making scope, evidence and inquiry paths reviewable
+- [Service-business website page map](resources/service-business-website-page-map.md), for planning canonical pages, facts and maintenance ownership
+- [GEO facts review sheet](resources/geo-facts-review-sheet.md), for keeping answer-ready facts supported and retrievable
+- [New website promotion log](resources/new-website-promotion-log.md), for recording useful promotion and public link evidence
 - [FAQ answer quality scoring sheet](resources/faq-answer-quality-scoring-sheet.md), for reviewing directness, factual support, next steps and structured question-and-answer pairs
 - [Search query intent map](resources/search-query-intent-map.md), for assigning questions to canonical pages, direct answers, evidence and next actions
 - [Content refresh priority matrix](resources/content-refresh-priority-matrix.md), for prioritizing factual, search and reader improvements without creating thin duplicate pages
