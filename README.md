@@ -81,6 +81,9 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [Content refresh priority matrix](resources/content-refresh-priority-matrix.md), for prioritizing factual, search and reader improvements without creating thin duplicate pages
 - [AI citation observation worksheet](resources/ai-citation-observation-worksheet.md), for recording answer-engine queries, citations, factual accuracy and uncertainty without overclaiming
 - [Website builder claim verification table](resources/website-builder-claim-verification-table.md), for checking costs, features, ownership and support claims against dated public evidence
+- [Free SaaS backlink quality checklist](resources/free-saas-backlink-quality-checklist.md), for screening software-directory placements before counting them
+- [Website builder directory description template](resources/website-builder-directory-description-template.md), for writing factual software profile copy
+- [Website builder listing verification log](resources/website-builder-listing-verification-log.md), for recording public-page and link evidence after submission
 - [InstantSite website launch checklist](https://tryinstantsite.com/guides/website-launch-checklist.html)
 - [Small-business SEO checklist](https://tryinstantsite.com/guides/small-business-website-seo-checklist.html)
 - [AI-agent readiness guide](https://tryinstantsite.com/guides/how-to-make-website-ai-agent-ready.html)
