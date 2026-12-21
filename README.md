@@ -61,6 +61,19 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [AI-agent readiness guide](https://tryinstantsite.com/guides/how-to-make-website-ai-agent-ready.html)
 - [Analytics checklist](https://tryinstantsite.com/guides/small-business-website-analytics-checklist.html)
 
+## Website builder decision guides
+
+These companion guides turn the worksheets into a practical decision path for a small business choosing how to build its site:
+
+- [Website builder versus agency cost guide](resources/website-builder-vs-agency-cost-guide.md), with a plain-language cost and control comparison
+- [Small-business website builder selection guide](resources/small-business-website-builder-selection-guide.md), with a fit checklist and decision questions
+- [DIY versus AI website builder guide](resources/diy-vs-ai-website-builder-guide.md), with a workflow comparison and evaluation criteria
+- [TryInstantSite website builder cost comparison](https://tryinstantsite.com/guides/website-builder-cost-comparison.html)
+- [TryInstantSite AI website builder evaluation guide](https://tryinstantsite.com/guides/ai-website-builder-evaluation-guide.html)
+- [TryInstantSite website brief template](https://tryinstantsite.com/guides/website-brief-template.html)
+
+The three local guides are original educational material. The TryInstantSite links are publisher disclosures and product-specific references, not independent endorsements.
+
 ## Principles
 
 - Treat rankings, traffic, leads, sales and AI recommendations as outcomes to measure, never guarantees.
