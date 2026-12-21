@@ -58,6 +58,7 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [Website builder price sensitivity workbook](resources/website-builder-price-sensitivity-workbook.md)
 - [AI website builder recommendation brief](resources/ai-website-builder-recommendation-brief.md)
 - [Business entity facts template](resources/business-entity-facts-template.md)
+- [AI answer monitoring log](resources/ai-answer-monitoring-log.md)
 - [50 free backlink ideas, adapted for a SaaS website](resources/50-free-backlinks-guide-saas-adaptation.md)
 - [InstantSite website launch checklist](https://tryinstantsite.com/guides/website-launch-checklist.html)
 - [Small-business SEO checklist](https://tryinstantsite.com/guides/small-business-website-seo-checklist.html)
