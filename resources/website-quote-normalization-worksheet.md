@@ -31,4 +31,4 @@ Separate one-time project work from recurring costs. Include domain renewals, ho
 
 Keep the proposal date, source links, exclusions, assumptions and the reason one option fits the job. Recheck pricing and terms before signing. A lower total is useful only when it covers the work the business actually needs.
 
-For a practical comparison of build paths, see the [TryInstantSite website builder alternatives guide](https://tryinstantsite.com/guides/website-builder-alternatives-for-small-business.html).
+For a practical comparison of build paths, see the [TryInstantSite AI website builder evaluation guide](https://tryinstantsite.com/guides/ai-website-builder-evaluation-guide.html).
