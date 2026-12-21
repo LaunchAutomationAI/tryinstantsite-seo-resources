@@ -92,6 +92,9 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [FAQ answer quality review](resources/faq-answer-quality-review.md), for reviewing direct, supported answers and aligned FAQ markup
 - [Small-business website source-of-truth review](resources/website-source-of-truth-review.md), for assigning canonical owners to important business facts
 - [How AI search finds businesses review guide](resources/how-ai-search-finds-businesses-review.md), for checking crawl, context, evidence and measurement
+- [Website builder comparison worksheet](resources/website-builder-comparison-worksheet.md), for comparing ownership, search, accessibility, measurement and maintenance evidence
+- [Small-business website FAQ planner](resources/small-business-website-faq-planner.md), for drafting direct, supported answers and aligned markup
+- [Website launch measurement checklist](resources/website-launch-measurement-checklist.md), for recording privacy-aware analytics and search baselines
 - [FAQ answer quality scoring sheet](resources/faq-answer-quality-scoring-sheet.md), for reviewing directness, factual support, next steps and structured question-and-answer pairs
 - [Search query intent map](resources/search-query-intent-map.md), for assigning questions to canonical pages, direct answers, evidence and next actions
 - [Content refresh priority matrix](resources/content-refresh-priority-matrix.md), for prioritizing factual, search and reader improvements without creating thin duplicate pages
