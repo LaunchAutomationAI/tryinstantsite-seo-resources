@@ -60,6 +60,7 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [Business entity facts template](resources/business-entity-facts-template.md)
 - [AI answer monitoring log](resources/ai-answer-monitoring-log.md)
 - [50 free backlink ideas, adapted for a SaaS website](resources/50-free-backlinks-guide-saas-adaptation.md)
+- [SaaS directory consistency checklist](resources/saas-directory-consistency-checklist.md), for screening free listings and verifying public pages
 - [InstantSite website launch checklist](https://tryinstantsite.com/guides/website-launch-checklist.html)
 - [Small-business SEO checklist](https://tryinstantsite.com/guides/small-business-website-seo-checklist.html)
 - [AI-agent readiness guide](https://tryinstantsite.com/guides/how-to-make-website-ai-agent-ready.html)
