@@ -64,6 +64,7 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [AI search readiness acceptance test](resources/ai-search-readiness-acceptance-test.md), for checking facts, crawlability, answers and measurement
 - [AI website builder listing audit](resources/ai-website-builder-listing-audit.md), for checking directory facts, answer quality and link evidence
 - [Website facts to cite checklist](resources/website-facts-to-cite-checklist.md), for checking public facts and destination links before a profile is published
+- [Website brief acceptance checklist](resources/website-brief-acceptance-checklist.md), for reviewing a draft before it becomes the public site
 - [InstantSite website launch checklist](https://tryinstantsite.com/guides/website-launch-checklist.html)
 - [Small-business SEO checklist](https://tryinstantsite.com/guides/small-business-website-seo-checklist.html)
 - [AI-agent readiness guide](https://tryinstantsite.com/guides/how-to-make-website-ai-agent-ready.html)
