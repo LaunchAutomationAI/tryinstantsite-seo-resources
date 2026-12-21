@@ -18,6 +18,7 @@
 - [Small-business GEO source audit](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/small-business-geo-source-audit.md): check facts, evidence, retrieval paths and maintenance dates on answer-ready pages.
 - [Solopreneur website launch brief](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/solopreneur-website-launch-brief.md): choose the first pages, actions, facts and maintenance checks for a one-person business.
 - [Small-business website cost evidence log](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/small-business-website-cost-evidence-log.md): record dated scope and recurring-cost evidence before comparing quotes.
+- [Website answer-first page test](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/website-answer-first-page-test.md): check direct answers, evidence, machine-readable structure and safe next actions before publication.
 
 ## Publisher notes
 

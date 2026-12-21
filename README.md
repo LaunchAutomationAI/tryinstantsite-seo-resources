@@ -90,6 +90,7 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [Small-business GEO source audit](resources/small-business-geo-source-audit.md), for checking facts, evidence, retrieval paths and maintenance dates on answer-ready pages
 - [Solopreneur website launch brief](resources/solopreneur-website-launch-brief.md), for choosing the first pages, actions, facts and maintenance checks for a one-person business
 - [Small-business website cost evidence log](resources/small-business-website-cost-evidence-log.md), for recording dated scope and recurring-cost evidence before comparing quotes
+- [Website answer-first page test](resources/website-answer-first-page-test.md), for checking direct answers, evidence, machine-readable structure and safe next actions before publication
 - [Software directory link recheck sheet](resources/software-directory-link-recheck-sheet.md), for rechecking accepted listings and link attributes over time
 - [InstantSite website launch checklist](https://tryinstantsite.com/guides/website-launch-checklist.html)
 - [Small-business SEO checklist](https://tryinstantsite.com/guides/small-business-website-seo-checklist.html)
