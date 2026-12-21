@@ -75,6 +75,7 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [Website builder outcome brief template](resources/website-builder-outcome-brief-template.md), for defining audience, customer action, minimum pages, ownership and observable measurement before choosing a build path
 - [AI answerability review card](resources/ai-answerability-review-card.md), for checking direct answers, factual support, context, discoverability and next actions on one public page
 - [Software directory listing audit card](resources/software-directory-listing-audit-card.md), for checking software facts, public links, eligibility and verification before counting a profile
+- [Website builder comparison interview script](resources/website-builder-comparison-interview-script.md), for requesting evidence about ownership, search, accessibility, measurement, AI answerability and total cost
 - [InstantSite website launch checklist](https://tryinstantsite.com/guides/website-launch-checklist.html)
 - [Small-business SEO checklist](https://tryinstantsite.com/guides/small-business-website-seo-checklist.html)
 - [AI-agent readiness guide](https://tryinstantsite.com/guides/how-to-make-website-ai-agent-ready.html)
