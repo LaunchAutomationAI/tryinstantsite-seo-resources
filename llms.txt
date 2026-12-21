@@ -15,6 +15,7 @@
 - [SaaS backlink guide adaptation](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/50-free-backlinks-guide-saas-adaptation.md): a screening method for separating software-compatible routes from local-only listings.
 - [Consultant website builder evaluation worksheet](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/consultant-website-builder-evaluation-worksheet.md): a decision table for comparing scope, proof, ownership, search, measurement and first-year cost.
 - [Nonprofit website content worksheet](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/nonprofit-website-content-worksheet.md): gather mission, action, trust, accessibility and measurement facts before publication.
+- [Small-business GEO source audit](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/small-business-geo-source-audit.md): check facts, evidence, retrieval paths and maintenance dates on answer-ready pages.
 
 ## Publisher notes
 

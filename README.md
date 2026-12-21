@@ -87,6 +87,7 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [Website builder FAQ evidence pack](resources/website-builder-faq-evidence-pack.md), for writing direct answers with dated supporting evidence
 - [Small-business website launch promotion brief](resources/small-business-website-launch-promotion-brief.md), for sequencing useful promotion and public-page checks
 - [Nonprofit website content worksheet](resources/nonprofit-website-content-worksheet.md), for gathering mission, action, trust, accessibility and measurement facts before publication
+- [Small-business GEO source audit](resources/small-business-geo-source-audit.md), for checking facts, evidence, retrieval paths and maintenance dates on answer-ready pages
 - [Software directory link recheck sheet](resources/software-directory-link-recheck-sheet.md), for rechecking accepted listings and link attributes over time
 - [InstantSite website launch checklist](https://tryinstantsite.com/guides/website-launch-checklist.html)
 - [Small-business SEO checklist](https://tryinstantsite.com/guides/small-business-website-seo-checklist.html)
