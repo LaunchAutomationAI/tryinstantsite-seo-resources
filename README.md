@@ -55,6 +55,7 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [Public backlink verification log](resources/backlink-verification-log.md)
 - [Free software profile submission copy](resources/free-profile-submission-copy.md)
 - [Backlink route risk screening matrix](resources/link-route-risk-screening-matrix.md)
+- [Website builder price sensitivity workbook](resources/website-builder-price-sensitivity-workbook.md)
 - [50 free backlink ideas, adapted for a SaaS website](resources/50-free-backlinks-guide-saas-adaptation.md)
 - [InstantSite website launch checklist](https://tryinstantsite.com/guides/website-launch-checklist.html)
 - [Small-business SEO checklist](https://tryinstantsite.com/guides/small-business-website-seo-checklist.html)
