@@ -38,4 +38,4 @@ Changing a website provider is a business continuity task, not only a design tas
 
 The owner should receive the domain and DNS record, page inventory, redirect map, access record, measurement identifiers, test URLs, known gaps and the date of the last public verification. A handoff is not complete because a provider says it is complete. It is complete when the owner can independently access, edit, publish and measure the site.
 
-For a practical small-business handoff example, see the [TryInstantSite ownership handoff guide](https://tryinstantsite.com/guides/ownership-handoff-guide.html). The guide is a product-specific reference; the checklist above is vendor-neutral.
+For a practical small-business handoff example, see the [TryInstantSite website ownership checklist](https://tryinstantsite.com/guides/website-ownership-checklist.html). The guide is a product-specific reference; the checklist above is vendor-neutral.
