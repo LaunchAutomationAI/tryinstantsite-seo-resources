@@ -80,6 +80,11 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [Small-business website indexing request playbook](resources/small-business-website-indexing-request-playbook.md), for preparing and recording an evidence-based indexing request
 - [AI search answerability checklist](resources/ai-search-answerability-checklist.md), for reviewing direct answers, facts, retrieval and maintenance
 - [Small-business website analytics QA](resources/small-business-website-analytics-qa.md), for checking measurement ownership, consent, events and interpretation
+- [Website ownership handoff evidence checklist](resources/website-ownership-handoff-evidence-checklist.md), for verifying access, exports and continuity
+- [Small-business website accessibility review](resources/small-business-website-accessibility-review.md), for checking keyboard, forms, contrast and content barriers
+- [Local SEO website evidence checklist](resources/local-seo-website-evidence-checklist.md), for keeping service and location facts consistent
+- [Small-business website cost evidence guide](resources/small-business-website-cost-evidence-guide.md), for normalizing first-year scope and exit costs
+- [Software directory profile facts checklist](resources/software-directory-profile-facts-checklist.md), for preparing factual profiles and verifying public links
 - [FAQ answer quality scoring sheet](resources/faq-answer-quality-scoring-sheet.md), for reviewing directness, factual support, next steps and structured question-and-answer pairs
 - [Search query intent map](resources/search-query-intent-map.md), for assigning questions to canonical pages, direct answers, evidence and next actions
 - [Content refresh priority matrix](resources/content-refresh-priority-matrix.md), for prioritizing factual, search and reader improvements without creating thin duplicate pages
