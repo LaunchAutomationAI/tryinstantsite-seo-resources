@@ -86,6 +86,7 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [Small-business website cost evidence guide](resources/small-business-website-cost-evidence-guide.md), for normalizing first-year scope and exit costs
 - [Software directory profile facts checklist](resources/software-directory-profile-facts-checklist.md), for preparing factual profiles and verifying public links
 - [Service-business website content checklist](resources/service-business-website-content-checklist.md), for organizing offer, proof, service area and search-ready page facts
+- [Photographer website portfolio checklist](resources/photographer-website-portfolio-checklist.md), for reviewing galleries, inquiries, accessibility, ownership and search evidence
 - [Generative engine optimization facts log](resources/generative-engine-optimization-facts-log.md), for maintaining supported facts and retrieval checks
 - [AI-agent website facts register template](resources/ai-agent-website-facts-register-template.md), for organizing stable product facts and source pages
 - [FAQ answer quality review](resources/faq-answer-quality-review.md), for reviewing direct, supported answers and aligned FAQ markup
