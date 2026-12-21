@@ -2,7 +2,7 @@
 
 This worksheet helps a consultant or solo professional compare an assisted website builder, freelancer, agency or do-it-yourself setup. It is designed for a real buying decision, not a template score. Record the evidence behind each answer and mark unknown items for follow-up.
 
-For the complete explanation, see the [website builder guide for consultants and solo professionals](https://tryinstantsite.com/guides/website-builder-for-consultants.html).
+For the complete explanation, see the [website builder guide for service businesses](https://tryinstantsite.com/guides/website-builder-for-service-business.html). The consultant-specific companion guide is prepared in the private site repository and will be linked after its manual release.
 
 ## Decision table
 
