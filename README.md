@@ -69,6 +69,9 @@ These companion guides turn the worksheets into a practical decision path for a 
 - [Small-business website builder selection guide](resources/small-business-website-builder-selection-guide.md), with a fit checklist and decision questions
 - [DIY versus AI website builder guide](resources/diy-vs-ai-website-builder-guide.md), with a workflow comparison and evaluation criteria
 - [Website builder total-cost-of-ownership worksheet](resources/website-builder-total-cost-of-ownership.md), with first-year cost and owner-time questions
+- [Website builder buyer interview questions](resources/website-builder-buyer-interview-questions.md), for comparing scope, ownership, quality and support
+- [Website launch risk register](resources/website-launch-risk-register.md), for recording evidence and responsibility before release
+- [AI answer citation review sheet](resources/ai-answer-citation-review-sheet.md), for testing answerability and citation evidence page by page
 - [TryInstantSite website builder cost comparison](https://tryinstantsite.com/guides/website-builder-cost-comparison.html)
 - [TryInstantSite AI website builder evaluation guide](https://tryinstantsite.com/guides/ai-website-builder-evaluation-guide.html)
 - [TryInstantSite website brief template](https://tryinstantsite.com/guides/website-brief-template.html)
