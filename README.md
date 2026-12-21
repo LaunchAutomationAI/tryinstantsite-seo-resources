@@ -94,6 +94,7 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [Free directory profile facts sheet](resources/free-directory-profile-facts-sheet.md), for preparing a factual software listing and verifying its public link
 - [Software directory fit decision tree](resources/software-directory-fit-decision-tree.md), for screening audience fit and free-listing conditions
 - [Software profile maintenance log](resources/software-profile-maintenance-log.md), for rechecking public facts and links after publication
+- [Free SaaS directory submission evidence checklist](resources/free-saas-directory-submission-evidence-checklist.md), for screening free routes and verifying public profile evidence
 - [Software directory link recheck sheet](resources/software-directory-link-recheck-sheet.md), for rechecking accepted listings and link attributes over time
 - [InstantSite website launch checklist](https://tryinstantsite.com/guides/website-launch-checklist.html)
 - [Small-business SEO checklist](https://tryinstantsite.com/guides/small-business-website-seo-checklist.html)
