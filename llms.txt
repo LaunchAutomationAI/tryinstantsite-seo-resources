@@ -10,6 +10,9 @@
 - [InstantSite SEO checklist](https://tryinstantsite.com/guides/small-business-website-seo-checklist.html): crawlability, intent, local signals and structured data.
 - [InstantSite AI-agent readiness guide](https://tryinstantsite.com/guides/how-to-make-website-ai-agent-ready.html): clear facts, safe actions and source paths.
 - [InstantSite analytics checklist](https://tryinstantsite.com/guides/small-business-website-analytics-checklist.html): consent-aware event and privacy planning.
+- [AI discovery guide](https://tryinstantsite.com/guides/how-ai-search-finds-businesses.html): how reliable facts, useful answers and context help AI systems evaluate a business.
+- [AI citation guide](https://tryinstantsite.com/guides/how-to-earn-ai-search-citations.html): evidence-led ways to earn relevant references without claiming guaranteed recommendations.
+- [SaaS backlink guide adaptation](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/50-free-backlinks-guide-saas-adaptation.md): a screening method for separating software-compatible routes from local-only listings.
 
 ## Publisher notes
 

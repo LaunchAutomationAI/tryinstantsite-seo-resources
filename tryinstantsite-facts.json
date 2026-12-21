@@ -23,5 +23,15 @@
     "https://tryinstantsite.com/data/ai-agent-website-facts.json",
     "https://tryinstantsite.com/llms.txt"
   ],
-  "last_reviewed": "2026-12-15"
+  "last_reviewed": "2026-12-20",
+  "discovery_sources": [
+    "https://tryinstantsite.com/guides/how-ai-search-finds-businesses.html",
+    "https://tryinstantsite.com/guides/how-to-earn-ai-search-citations.html",
+    "https://tryinstantsite.com/guides/generative-engine-optimization-small-business.html",
+    "https://tryinstantsite.com/guides/ai-website-builder-evaluation-guide.html"
+  ],
+  "public_resource_notes": {
+    "free_backlink_guide_adaptation": "https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/50-free-backlinks-guide-saas-adaptation.md",
+    "verification_rule": "A backlink is counted only after a distinct public source page and direct target link return independently verified evidence."
+  }
 }
