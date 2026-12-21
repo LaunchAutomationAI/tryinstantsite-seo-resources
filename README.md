@@ -9,6 +9,7 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [Search indexing evidence log](resources/search-indexing-evidence.md)
 - [AI-agent facts register](resources/ai-agent-facts-register.md)
 - [AI website builder evaluation worksheet](resources/ai-website-builder-evaluation.md)
+- [Answer-first content brief](resources/answer-first-content-brief.md)
 - [InstantSite website launch checklist](https://tryinstantsite.com/guides/website-launch-checklist.html)
 - [Small-business SEO checklist](https://tryinstantsite.com/guides/small-business-website-seo-checklist.html)
 - [AI-agent readiness guide](https://tryinstantsite.com/guides/how-to-make-website-ai-agent-ready.html)
