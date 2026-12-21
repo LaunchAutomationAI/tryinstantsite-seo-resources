@@ -30,4 +30,4 @@ A photographer website should make a careful selection of work easy to understan
 - Keep organization, service, contact and location facts consistent across the site.
 - Verify the canonical URL, sitemap entry, internal links and structured data anonymously after publishing.
 
-For a worked example, see [Best website builder for photographers](https://tryinstantsite.com/guides/website-builder-for-photographers.html) and the [small-business accessibility checklist](https://tryinstantsite.com/guides/small-business-website-accessibility-checklist.html). These pages describe observable checks without promising rankings, traffic or AI recommendations.
+For a worked selection framework, see [how to choose a website builder](https://tryinstantsite.com/guides/how-to-choose-a-website-builder.html) and the [small-business accessibility checklist](https://tryinstantsite.com/guides/small-business-website-accessibility-checklist.html). These pages describe observable checks without promising rankings, traffic or AI recommendations.
