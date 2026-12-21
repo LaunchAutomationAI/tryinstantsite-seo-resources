@@ -77,6 +77,9 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [Software directory listing audit card](resources/software-directory-listing-audit-card.md), for checking software facts, public links, eligibility and verification before counting a profile
 - [Website builder comparison interview script](resources/website-builder-comparison-interview-script.md), for requesting evidence about ownership, search, accessibility, measurement, AI answerability and total cost
 - [Website builder versus five-thousand-dollar agency evidence brief](resources/website-builder-vs-five-thousand-agency-evidence-brief.md), for comparing scope, ownership, discovery and first-year cost with observable evidence
+- [Small-business website indexing request playbook](resources/small-business-website-indexing-request-playbook.md), for preparing and recording an evidence-based indexing request
+- [AI search answerability checklist](resources/ai-search-answerability-checklist.md), for reviewing direct answers, facts, retrieval and maintenance
+- [Small-business website analytics QA](resources/small-business-website-analytics-qa.md), for checking measurement ownership, consent, events and interpretation
 - [FAQ answer quality scoring sheet](resources/faq-answer-quality-scoring-sheet.md), for reviewing directness, factual support, next steps and structured question-and-answer pairs
 - [Search query intent map](resources/search-query-intent-map.md), for assigning questions to canonical pages, direct answers, evidence and next actions
 - [Content refresh priority matrix](resources/content-refresh-priority-matrix.md), for prioritizing factual, search and reader improvements without creating thin duplicate pages
