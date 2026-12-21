@@ -23,6 +23,7 @@
 - [Software directory fit decision tree](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/software-directory-fit-decision-tree.md): screen audience fit and free-listing conditions.
 - [Software profile maintenance log](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/software-profile-maintenance-log.md): recheck public facts and links after publication.
 - [Free SaaS directory submission evidence checklist](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/free-saas-directory-submission-evidence-checklist.md): screen free directory routes and verify public profile evidence.
+- [Public listing link verification guide](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/public-listing-link-verification-guide.md): check public pages, target URLs and link attributes before counting a backlink.
 
 ## Publisher notes
 
