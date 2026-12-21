@@ -84,6 +84,9 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [Free SaaS backlink quality checklist](resources/free-saas-backlink-quality-checklist.md), for screening software-directory placements before counting them
 - [Website builder directory description template](resources/website-builder-directory-description-template.md), for writing factual software profile copy
 - [Website builder listing verification log](resources/website-builder-listing-verification-log.md), for recording public-page and link evidence after submission
+- [Website builder FAQ evidence pack](resources/website-builder-faq-evidence-pack.md), for writing direct answers with dated supporting evidence
+- [Small-business website launch promotion brief](resources/small-business-website-launch-promotion-brief.md), for sequencing useful promotion and public-page checks
+- [Software directory link recheck sheet](resources/software-directory-link-recheck-sheet.md), for rechecking accepted listings and link attributes over time
 - [InstantSite website launch checklist](https://tryinstantsite.com/guides/website-launch-checklist.html)
 - [Small-business SEO checklist](https://tryinstantsite.com/guides/small-business-website-seo-checklist.html)
 - [AI-agent readiness guide](https://tryinstantsite.com/guides/how-to-make-website-ai-agent-ready.html)
