@@ -68,6 +68,7 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [Backlink quality and indexing checklist](resources/backlink-quality-and-indexing-checklist.md), for screening routes and verifying public pages before crediting a link
 - [Website builder ownership handoff checklist](resources/website-builder-ownership-handoff-checklist.md), for transferring domains, content, measurement and publishing access safely
 - [Website builder vendor evidence request template](resources/website-builder-vendor-evidence-request-template.md), for comparing scope, ownership, search, accessibility, privacy and support claims
+- [50 free backlink route matrix](resources/50-free-backlink-route-matrix.md), for adapting a directory checklist to an online software product
 - [InstantSite website launch checklist](https://tryinstantsite.com/guides/website-launch-checklist.html)
 - [Small-business SEO checklist](https://tryinstantsite.com/guides/small-business-website-seo-checklist.html)
 - [AI-agent readiness guide](https://tryinstantsite.com/guides/how-to-make-website-ai-agent-ready.html)
