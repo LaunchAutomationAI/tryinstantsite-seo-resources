@@ -86,6 +86,11 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [Small-business website cost evidence guide](resources/small-business-website-cost-evidence-guide.md), for normalizing first-year scope and exit costs
 - [Software directory profile facts checklist](resources/software-directory-profile-facts-checklist.md), for preparing factual profiles and verifying public links
 - [Service-business website content checklist](resources/service-business-website-content-checklist.md), for organizing offer, proof, service area and search-ready page facts
+- [Generative engine optimization facts log](resources/generative-engine-optimization-facts-log.md), for maintaining supported facts and retrieval checks
+- [AI-agent website facts register template](resources/ai-agent-website-facts-register-template.md), for organizing stable product facts and source pages
+- [FAQ answer quality review](resources/faq-answer-quality-review.md), for reviewing direct, supported answers and aligned FAQ markup
+- [Small-business website source-of-truth review](resources/website-source-of-truth-review.md), for assigning canonical owners to important business facts
+- [How AI search finds businesses review guide](resources/how-ai-search-finds-businesses-review.md), for checking crawl, context, evidence and measurement
 - [FAQ answer quality scoring sheet](resources/faq-answer-quality-scoring-sheet.md), for reviewing directness, factual support, next steps and structured question-and-answer pairs
 - [Search query intent map](resources/search-query-intent-map.md), for assigning questions to canonical pages, direct answers, evidence and next actions
 - [Content refresh priority matrix](resources/content-refresh-priority-matrix.md), for prioritizing factual, search and reader improvements without creating thin duplicate pages
