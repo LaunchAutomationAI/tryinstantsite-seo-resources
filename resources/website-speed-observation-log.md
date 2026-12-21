@@ -15,6 +15,6 @@ Use this log to compare repeatable page-load observations across devices and con
 - Confirm that a speed change did not hide content or break an action.
 - Recheck after the observation window instead of assuming instant ranking gains.
 
-Related guide: [Small-business website speed checklist](https://tryinstantsite.com/guides/website-speed-checklist.html)
+Related guide: [Small-business website audit study](https://tryinstantsite.com/guides/small-business-website-audit-study.html)
 
 Publisher note: Independent educational worksheet. Performance varies by device, network and page content.
