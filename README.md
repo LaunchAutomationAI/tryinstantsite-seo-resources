@@ -92,6 +92,8 @@ This public toolkit collects practical, vendor-neutral worksheets for planning, 
 - [Small-business website cost evidence log](resources/small-business-website-cost-evidence-log.md), for recording dated scope and recurring-cost evidence before comparing quotes
 - [Website answer-first page test](resources/website-answer-first-page-test.md), for checking direct answers, evidence, machine-readable structure and safe next actions before publication
 - [Free directory profile facts sheet](resources/free-directory-profile-facts-sheet.md), for preparing a factual software listing and verifying its public link
+- [Software directory fit decision tree](resources/software-directory-fit-decision-tree.md), for screening audience fit and free-listing conditions
+- [Software profile maintenance log](resources/software-profile-maintenance-log.md), for rechecking public facts and links after publication
 - [Software directory link recheck sheet](resources/software-directory-link-recheck-sheet.md), for rechecking accepted listings and link attributes over time
 - [InstantSite website launch checklist](https://tryinstantsite.com/guides/website-launch-checklist.html)
 - [Small-business SEO checklist](https://tryinstantsite.com/guides/small-business-website-seo-checklist.html)

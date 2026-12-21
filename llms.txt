@@ -20,6 +20,8 @@
 - [Small-business website cost evidence log](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/small-business-website-cost-evidence-log.md): record dated scope and recurring-cost evidence before comparing quotes.
 - [Website answer-first page test](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/website-answer-first-page-test.md): check direct answers, evidence, machine-readable structure and safe next actions before publication.
 - [Free directory profile facts sheet](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/free-directory-profile-facts-sheet.md): prepare a factual software listing and verify its public link.
+- [Software directory fit decision tree](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/software-directory-fit-decision-tree.md): screen audience fit and free-listing conditions.
+- [Software profile maintenance log](https://github.com/LaunchAutomationAI/tryinstantsite-seo-resources/blob/main/resources/software-profile-maintenance-log.md): recheck public facts and links after publication.
 
 ## Publisher notes
 
